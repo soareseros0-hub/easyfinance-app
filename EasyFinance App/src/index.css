@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', sans-serif;
+
+  --primary: 6 20 73;
+  --primary-container: 30 42 94;
+  --on-primary-container: 200 210 240;
+  --on-primary: 255 255 255;
+  --secondary: 34 197 94;
+  --secondary-container: 187 247 208;
+  --on-secondary-container: 22 101 52;
+  --surface: 247 249 251;
+  --surface-container: 236 238 240;
+  --surface-container-low: 242 244 246;
+  --surface-container-lowest: 255 255 255;
+  --on-surface: 25 28 30;
+  --on-surface-variant: 69 70 79;
+  --outline-variant: 198 197 209;
+  --error: 186 26 26;
+  --tertiary: 139 92 246;
+}
+
+.dark {
+  --primary: 153 185 255;
+  --primary-container: 30 55 130;
+  --on-primary-container: 195 210 255;
+  --on-primary: 6 20 73;
+  --secondary: 120 220 160;
+  --secondary-container: 20 80 50;
+  --on-secondary-container: 187 247 208;
+  --surface: 10 12 16;
+  --surface-container: 22 24 30;
+  --surface-container-low: 16 18 23;
+  --surface-container-lowest: 28 30 37;
+  --on-surface: 225 227 229;
+  --on-surface-variant: 150 152 162;
+  --outline-variant: 50 52 62;
+  --error: 255 170 165;
+  --tertiary: 195 175 255;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface transition-colors duration-500;
+  }
+}
+
+@layer components {
+  .fluid-ledger-card {
+    @apply bg-surface-container-lowest rounded-xl shadow-[0_32px_64px_rgba(0,0,0,0.04)] border border-outline-variant/20 transition-all duration-500;
+  }
+  
+  .glass-nav {
+    @apply bg-surface/80 backdrop-blur-xl sticky top-0 z-50 shadow-[0_32px_64px_rgba(0,0,0,0.04)];
+  }
+
+  .btn-primary {
+    @apply px-8 py-4 bg-primary text-on-primary font-bold rounded-full hover:shadow-xl hover:scale-105 transition-all duration-300;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-4 bg-secondary-container text-on-secondary-container font-black rounded-full hover:scale-105 transition-all shadow-lg;
+  }
+
+  .momentum-input {
+    @apply w-full p-4 bg-surface-container-low rounded-lg outline-none transition-all duration-300 focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 text-on-surface;
+  }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined' !important;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-feature-settings: 'liga';
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+}

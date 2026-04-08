@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EasyFinance Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#002118",
+                        "on-secondary-container": "#00743a",
+                        "on-primary-fixed": "#08164b",
+                        "surface-tint": "#505b92",
+                        "primary-container": "#1e2a5e",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#b1efd8",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary": "#ffffff",
+                        "background": "#f7f9fb",
+                        "tertiary-fixed-dim": "#96d3bd",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#061449",
+                        "on-primary-container": "#8793cd",
+                        "on-secondary-fixed": "#00210c",
+                        "primary-fixed": "#dde1ff",
+                        "secondary": "#006d37",
+                        "secondary-container": "#6bfe9c",
+                        "outline-variant": "#c6c5d1",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#003528",
+                        "inverse-on-surface": "#eff1f3",
+                        "inverse-primary": "#b9c3ff",
+                        "primary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed-variant": "#384378",
+                        "inverse-surface": "#2d3133",
+                        "surface": "#f7f9fb",
+                        "secondary-fixed": "#6bfe9c",
+                        "surface-variant": "#e0e3e5",
+                        "outline": "#767680",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d8dadc",
+                        "on-secondary-fixed-variant": "#005228",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-surface-variant": "#45464f",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#65a18c",
+                        "surface-container": "#eceef0",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#4ae183",
+                        "on-tertiary-fixed-variant": "#0d503f",
+                        "on-background": "#191c1e",
+                        "surface-container-high": "#e6e8ea",
+                        "on-surface": "#191c1e",
+                        "tertiary": "#001e16"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .step-inactive { display: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+<!-- Progress Header -->
+<header class="w-full max-w-2xl mx-auto pt-12 px-6">
+<div class="flex items-center justify-between mb-6">
+<span class="text-primary font-black text-xl tracking-tight">EasyFinance</span>
+<span class="text-on-surface-variant font-label text-sm tracking-wider uppercase">Passo 1 de 3</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/3 transition-all duration-500"></div>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center px-6 py-12">
+<!-- Step 1: Income (Visible by Default) -->
+<section class="w-full max-w-2xl" id="step-1">
+<div class="mb-10">
+<h1 class="text-primary text-4xl md:text-5xl font-extrabold tracking-tight mb-4 leading-tight">
+                    Qual sua renda mensal?
+                </h1>
+<p class="text-on-surface-variant text-lg">Precisamos disso para calcular sua capacidade de investimento.</p>
+</div>
+<div class="relative group">
+<span class="absolute left-6 top-1/2 -translate-y-1/2 text-on-surface-variant font-bold text-3xl">R$</span>
+<input class="w-full bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 rounded-xl py-8 pl-20 pr-8 text-4xl font-black text-primary placeholder:text-on-surface-variant/30 transition-all duration-300" placeholder="0,00" type="text"/>
+</div>
+<div class="mt-12 flex justify-end">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-full font-bold text-lg flex items-center gap-3 hover:shadow-xl transition-all active:scale-95">
+                    Próximo
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Step 2: Problem Selection (Hidden) -->
+<section class="w-full max-w-4xl step-inactive" id="step-2">
+<div class="mb-10 text-center">
+<h1 class="text-primary text-4xl md:text-5xl font-extrabold tracking-tight mb-4 leading-tight">
+                    Qual seu maior problema hoje?
+                </h1>
+<p class="text-on-surface-variant text-lg">Entender seu desafio ajuda a personalizar sua jornada.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Option Card 1 -->
+<button class="group relative flex flex-col items-start p-8 bg-surface-container-lowest rounded-xl text-left transition-all hover:bg-primary-container hover:text-white border-2 border-transparent hover:border-primary-container">
+<div class="bg-surface-container-low p-4 rounded-xl mb-6 group-hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl" data-icon="query_stats">query_stats</span>
+</div>
+<h3 class="font-bold text-xl mb-2">Não sei para onde meu dinheiro vai</h3>
+<p class="text-on-surface-variant group-hover:text-white/70">Falta de visibilidade nos gastos diários.</p>
+</button>
+<!-- Option Card 2 -->
+<button class="group relative flex flex-col items-start p-8 bg-surface-container-lowest rounded-xl text-left transition-all hover:bg-primary-container hover:text-white border-2 border-transparent hover:border-primary-container">
+<div class="bg-surface-container-low p-4 rounded-xl mb-6 group-hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl" data-icon="trending_down">trending_down</span>
+</div>
+<h3 class="font-bold text-xl mb-2">Gasto mais do que ganho</h3>
+<p class="text-on-surface-variant group-hover:text-white/70">O saldo fecha no vermelho quase todo mês.</p>
+</button>
+<!-- Option Card 3 -->
+<button class="group relative flex flex-col items-start p-8 bg-surface-container-lowest rounded-xl text-left transition-all hover:bg-primary-container hover:text-white border-2 border-transparent hover:border-primary-container">
+<div class="bg-surface-container-low p-4 rounded-xl mb-6 group-hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl" data-icon="savings">savings</span>
+</div>
+<h3 class="font-bold text-xl mb-2">Quero economizar dinheiro</h3>
+<p class="text-on-surface-variant group-hover:text-white/70">Dificuldade em manter uma reserva financeira.</p>
+</button>
+<!-- Option Card 4 -->
+<button class="group relative flex flex-col items-start p-8 bg-surface-container-lowest rounded-xl text-left transition-all hover:bg-primary-container hover:text-white border-2 border-transparent hover:border-primary-container">
+<div class="bg-surface-container-low p-4 rounded-xl mb-6 group-hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl" data-icon="receipt_long">receipt_long</span>
+</div>
+<h3 class="font-bold text-xl mb-2">Tenho muitas contas para pagar</h3>
+<p class="text-on-surface-variant group-hover:text-white/70">O excesso de boletos está fora de controle.</p>
+</button>
+</div>
+<div class="mt-12 flex justify-between items-center">
+<button class="text-on-surface-variant font-bold flex items-center gap-2 px-6 py-4 hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+                    Voltar
+                </button>
+<button class="bg-primary text-on-primary px-10 py-5 rounded-full font-bold text-lg flex items-center gap-3 hover:shadow-xl transition-all">
+                    Próximo
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Step 3: Goals (Hidden) -->
+<section class="w-full max-w-2xl step-inactive" id="step-3">
+<div class="mb-10">
+<h1 class="text-primary text-4xl md:text-5xl font-extrabold tracking-tight mb-4 leading-tight">
+                    Qual seu objetivo financeiro?
+                </h1>
+<p class="text-on-surface-variant text-lg">Defina uma meta clara para sua liberdade financeira.</p>
+</div>
+<div class="space-y-4">
+<!-- Goal Option 1 -->
+<button class="w-full flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl border-2 border-transparent hover:border-secondary transition-all group">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-3xl" data-icon="payments">payments</span>
+</div>
+<span class="text-2xl font-bold text-primary">economizar</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary opacity-0 group-hover:opacity-100 transition-all" data-icon="check_circle">check_circle</span>
+</button>
+<!-- Goal Option 2 -->
+<button class="w-full flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl border-2 border-transparent hover:border-secondary transition-all group">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-3xl" data-icon="credit_score">credit_score</span>
+</div>
+<span class="text-2xl font-bold text-primary">sair das dívidas</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary opacity-0 group-hover:opacity-100 transition-all" data-icon="check_circle">check_circle</span>
+</button>
+<!-- Goal Option 3 -->
+<button class="w-full flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl border-2 border-transparent hover:border-secondary transition-all group">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-3xl" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<span class="text-2xl font-bold text-primary">controlar gastos</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary opacity-0 group-hover:opacity-100 transition-all" data-icon="check_circle">check_circle</span>
+</button>
+</div>
+<div class="mt-12 flex justify-between items-center">
+<button class="text-on-surface-variant font-bold flex items-center gap-2 px-6 py-4 hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+                    Voltar
+                </button>
+<button class="bg-secondary text-on-secondary px-10 py-5 rounded-full font-bold text-lg flex items-center gap-3 hover:shadow-xl transition-all">
+                    Finalizar
+                    <span class="material-symbols-outlined" data-icon="done_all">done_all</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Contextual Footer (Only on Onboarding to emphasize focus) -->
+<footer class="w-full py-8 text-center text-on-surface-variant/40 text-sm font-label uppercase tracking-widest">
+        Segurança Nível Bancário • Criptografia Ponta-a-Ponta
+    </footer>
+</body></html>

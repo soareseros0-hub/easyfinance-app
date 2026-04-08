@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EasyFinance - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#002118",
+              "on-secondary-container": "#00743a",
+              "on-primary-fixed": "#08164b",
+              "surface-tint": "#505b92",
+              "primary-container": "#1e2a5e",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#b1efd8",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "on-primary": "#ffffff",
+              "background": "#f7f9fb",
+              "tertiary-fixed-dim": "#96d3bd",
+              "surface-bright": "#f7f9fb",
+              "primary": "#061449",
+              "on-primary-container": "#8793cd",
+              "on-secondary-fixed": "#00210c",
+              "primary-fixed": "#dde1ff",
+              "secondary": "#006d37",
+              "secondary-container": "#6bfe9c",
+              "outline-variant": "#c6c5d1",
+              "on-error-container": "#93000a",
+              "tertiary-container": "#003528",
+              "inverse-on-surface": "#eff1f3",
+              "inverse-primary": "#b9c3ff",
+              "primary-fixed-dim": "#b9c3ff",
+              "on-primary-fixed-variant": "#384378",
+              "inverse-surface": "#2d3133",
+              "surface": "#f7f9fb",
+              "secondary-fixed": "#6bfe9c",
+              "surface-variant": "#e0e3e5",
+              "outline": "#767680",
+              "error-container": "#ffdad6",
+              "error": "#ba1a1a",
+              "surface-dim": "#d8dadc",
+              "on-secondary-fixed-variant": "#005228",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface-variant": "#45464f",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-container": "#65a18c",
+              "surface-container": "#eceef0",
+              "on-secondary": "#ffffff",
+              "secondary-fixed-dim": "#4ae183",
+              "on-tertiary-fixed-variant": "#0d503f",
+              "on-background": "#191c1e",
+              "surface-container-high": "#e6e8ea",
+              "on-surface": "#191c1e",
+              "tertiary": "#001e16"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .fluid-bg {
+            background: radial-gradient(circle at 0% 0%, rgba(6, 20, 73, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 100% 100%, rgba(0, 109, 55, 0.05) 0%, transparent 50%);
+        }
+        .ghost-border {
+            border: 1px solid rgba(198, 197, 209, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-6 fluid-bg overflow-x-hidden">
+<!-- Brand Header (Floating/Minimal) -->
+<header class="mb-12 text-center">
+<h1 class="text-3xl font-black tracking-tight text-primary">EasyFinance</h1>
+<p class="text-on-surface-variant font-medium text-sm tracking-wider uppercase mt-2">Premium Ledger</p>
+</header>
+<main class="w-full max-w-md">
+<!-- Login Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_32px_64px_rgba(6,20,73,0.04)] p-8 md:p-12 relative overflow-hidden">
+<!-- Contextual Suppressed Navigation Check: Login page has no Top/Bottom nav as per rule -->
+<div class="mb-10">
+<h2 class="text-2xl font-bold text-on-surface mb-2">Bem-vindo de volta</h2>
+<p class="text-on-surface-variant text-sm">Acesse sua jornada financeira personalizada.</p>
+</div>
+<!-- Form -->
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="block text-xs font-bold tracking-widest text-on-surface-variant uppercase ml-1" for="email">E-mail</label>
+<div class="relative">
+<input class="w-full h-14 px-5 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/10 focus:bg-surface-container-lowest transition-all duration-300 text-on-surface placeholder:text-outline/50" id="email" placeholder="seu@email.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center px-1">
+<label class="block text-xs font-bold tracking-widest text-on-surface-variant uppercase" for="password">Senha</label>
+<a class="text-xs font-bold text-primary hover:underline" href="#">Esqueci minha senha</a>
+</div>
+<div class="relative">
+<input class="w-full h-14 px-5 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/10 focus:bg-surface-container-lowest transition-all duration-300 text-on-surface placeholder:text-outline/50" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Primary Action -->
+<button class="w-full h-14 bg-primary text-on-primary rounded-full font-bold text-lg hover:opacity-90 active:scale-95 transition-all shadow-lg shadow-primary/10" type="submit">
+                    Entrar
+                </button>
+</form>
+<!-- Separator -->
+<div class="flex items-center my-8">
+<div class="flex-grow h-px bg-surface-container"></div>
+<span class="px-4 text-[10px] font-bold tracking-widest text-outline uppercase">ou continue com</span>
+<div class="flex-grow h-px bg-surface-container"></div>
+</div>
+<!-- Social Action -->
+<button class="w-full h-14 bg-surface-container-low text-on-surface-variant rounded-full font-bold flex items-center justify-center gap-3 hover:bg-surface-container transition-colors ghost-border">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+                Login com Google
+            </button>
+<!-- Secondary Action -->
+<div class="mt-10 text-center">
+<p class="text-on-surface-variant text-sm mb-4">Ainda não tem uma conta?</p>
+<button class="w-full h-12 bg-secondary-container text-on-secondary-container rounded-full font-bold hover:opacity-90 active:scale-95 transition-all">
+                    Criar conta
+                </button>
+</div>
+<!-- Absolute Texture Detail -->
+<div class="absolute -top-12 -right-12 w-24 h-24 bg-secondary/5 rounded-full blur-2xl"></div>
+<div class="absolute -bottom-12 -left-12 w-32 h-32 bg-primary/5 rounded-full blur-3xl"></div>
+</div>
+<!-- Footer Links -->
+<footer class="mt-8 flex justify-center gap-8">
+<a class="text-[11px] font-bold tracking-widest text-outline uppercase hover:text-primary transition-colors" href="#">Políticas</a>
+<a class="text-[11px] font-bold tracking-widest text-outline uppercase hover:text-primary transition-colors" href="#">Privacidade</a>
+<a class="text-[11px] font-bold tracking-widest text-outline uppercase hover:text-primary transition-colors" href="#">Ajuda</a>
+</footer>
+</main>
+<!-- Visual Anchor Ornament -->
+<div class="fixed top-1/2 left-0 -translate-y-1/2 -translate-x-1/2 opacity-20 pointer-events-none hidden lg:block">
+<div class="w-[600px] h-[600px] border border-primary/10 rounded-full flex items-center justify-center">
+<div class="w-[450px] h-[450px] border border-primary/10 rounded-full flex items-center justify-center">
+<div class="w-[300px] h-[300px] border border-primary/10 rounded-full"></div>
+</div>
+</div>
+</div>
+</body></html>

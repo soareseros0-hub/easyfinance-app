@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#002118",
+                        "on-secondary-container": "#00743a",
+                        "on-primary-fixed": "#08164b",
+                        "surface-tint": "#505b92",
+                        "primary-container": "#1e2a5e",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#b1efd8",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary": "#ffffff",
+                        "background": "#f7f9fb",
+                        "tertiary-fixed-dim": "#96d3bd",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#061449",
+                        "on-primary-container": "#8793cd",
+                        "on-secondary-fixed": "#00210c",
+                        "primary-fixed": "#dde1ff",
+                        "secondary": "#006d37",
+                        "secondary-container": "#6bfe9c",
+                        "outline-variant": "#c6c5d1",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#003528",
+                        "inverse-on-surface": "#eff1f3",
+                        "inverse-primary": "#b9c3ff",
+                        "primary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed-variant": "#384378",
+                        "inverse-surface": "#2d3133",
+                        "surface": "#f7f9fb",
+                        "secondary-fixed": "#6bfe9c",
+                        "surface-variant": "#e0e3e5",
+                        "outline": "#767680",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d8dadc",
+                        "on-secondary-fixed-variant": "#005228",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-surface-variant": "#45464f",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#65a18c",
+                        "surface-container": "#eceef0",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#4ae183",
+                        "on-tertiary-fixed-variant": "#0d503f",
+                        "on-background": "#191c1e",
+                        "surface-container-high": "#e6e8ea",
+                        "on-surface": "#191c1e",
+                        "tertiary": "#001e16"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation -->
+<nav class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_32px_64px_rgba(6,20,73,0.04)] font-['Inter'] antialiased">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tight text-indigo-950 dark:text-white">
+                EasyFinance
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-indigo-900 dark:text-white font-bold border-b-2 border-indigo-900" href="#">Dashboard</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-indigo-700 transition-colors" href="#">Reports</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-indigo-700 transition-colors" href="#">My Bills</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-indigo-700 transition-colors" href="#">Profile</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-100/50 rounded-full transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-100/50 rounded-full transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-slate-200 overflow-hidden ml-2">
+<img class="w-full h-full object-cover" data-alt="User profile photo avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoqGt8r3mDeBIu4Bg2vDx67FDCnSJNYZLnq0hnUIefHnkB5Bq10XvKbwQBxF7RqSL_ZcrVtXWgdDLV-SRF6E59BPFaQRs3H88P6Qd_5iusTAHrPXacuEX6iqxdskCaFKni95gHvFnEeuKVhz_wjSCfrIn6aJyW6Hd7JgP0PiHdkzxC3NP02J0EvW6uj_QuNptvilDh9wpmkuW_IrEdTphQT3eFH3HjQl-4iwwfQPnDhHhhb328WVblTDAtF1SaBRREn5NDkehVBXs"/>
+</div>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative pt-20 pb-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-secondary-container/30 text-on-secondary-container rounded-full mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-xs font-bold uppercase tracking-widest">Finanças Inteligentes</span>
+</div>
+<h1 class="text-5xl lg:text-7xl font-extrabold text-primary leading-[1.1] tracking-tight mb-8">
+                        Controle seu dinheiro em menos de 30 segundos.
+                    </h1>
+<p class="text-xl text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+                        O EasyFinance mostra exatamente para onde seu dinheiro está indo e ajuda você a parar de perder dinheiro todos os meses.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="px-8 py-5 bg-primary text-on-primary font-bold rounded-full hover:shadow-xl hover:scale-105 transition-all duration-300">
+                            Começar agora
+                        </button>
+<button class="px-8 py-5 bg-white text-primary border-2 border-primary/10 font-bold rounded-full hover:bg-surface-container-low transition-all duration-300">
+                            Testar grátis
+                        </button>
+</div>
+<!-- Social Proof -->
+<div class="mt-12 flex items-center gap-4">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-4 border-surface" data-alt="User testimonial face 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrMLr7mQ80n1eeu8BwWJG7DpURo_CruWT7_b8UX4dwlX0WRtjn2_cPgXxz6vgIWpSnoZNhvs-zY1a5OVTLY3IsOHS1MasplMQEPyC4d8d_Vg9lwKDteXTmKnlUSdlQJ2k9Qbc6LDr5763mapXb3H3TEwBtNIBx5avuCPpOv16bCUFOBEfp59iI94ME3uy7cspor9ihmdkAvvOd8GvFMzQ48GmKNPtnXBiO9s38NWlviocATwoKmz1jAL7yFWzl-pOIE_05VrCpvKk"/>
+<img class="w-10 h-10 rounded-full border-4 border-surface" data-alt="User testimonial face 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKghuNkFa1PWfKdAxOgoIg9dN-BykGwSiD_TYR3Ga8jM9KW9ZLxXT-xgOLw1nz6nBUB-KjYpoxe-YQ3irCkJjpsAD0wBP3RNIfq00-htzELM_IH4kY07gy6x_EJ1Xu_pfrRK_SfC8uytheYgpmFhXaVNuoLLiCVnIUrtdoe2Oe7rMj6QtB2OW_HIZ7wX83cyvI1nEsLhFeebDDWFGrk3neTcIWBkh5rxEStLyhkCK0BNCMMG7HyKziO7FSiKY9G3GZvDRBwdEEauU"/>
+<img class="w-10 h-10 rounded-full border-4 border-surface" data-alt="User testimonial face 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAhdypAlwX7nZoBV2Zs8SP9WoiOY3xzstN0PzcyLokl4Atq8vyuE53CqihcJWHH8imCM1EQtYbhV7TSS41JyKSNQ4DzJpz58u1XmsWJ4KLzOY5rOuP0FSYScFNQqieWaN9w6jpYtdTllf_pIZjne1i6GoUGArKi6lO5qA7FYUbucpCMPyrKi1PxXcK1dLCDh-vS6EWBtQv07Y_JcEXTevlegMCCUoZ3vn7eFLq3pefGdMk8ofhIP5ZqRCaz357uYqM8B22Co3j8S0"/>
+</div>
+<p class="text-sm font-medium text-on-surface-variant">
+                            Mais de <span class="text-primary font-bold">5.000 usuários</span> já organizam suas finanças com EasyFinance.
+                        </p>
+</div>
+</div>
+<div class="relative lg:h-[600px]">
+<!-- Dashboard Mockup -->
+<div class="relative z-20 bg-surface-container-lowest rounded-xl shadow-[0_64px_128px_rgba(6,20,73,0.1)] p-4 border border-outline-variant/20 overflow-hidden h-full">
+<div class="flex items-center gap-2 mb-6 px-4">
+<div class="w-3 h-3 rounded-full bg-error/40"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+</div>
+<div class="space-y-6">
+<!-- Balance Card Mockup -->
+<div class="bg-primary p-8 rounded-lg text-on-primary">
+<span class="text-xs uppercase tracking-widest opacity-70">Saldo Total</span>
+<div class="text-4xl font-bold mt-2">R$ 12.450,00</div>
+<div class="mt-6 flex items-center gap-2 text-secondary-container">
+<span class="material-symbols-outlined">trending_up</span>
+<span class="text-sm font-bold">+12% este mês</span>
+</div>
+</div>
+<!-- Small metric cards -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-lg">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Gastos Fixos</span>
+<div class="text-xl font-bold text-primary mt-1">R$ 4.200</div>
+</div>
+<div class="bg-secondary-container/20 p-6 rounded-lg">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Pode gastar</span>
+<div class="text-xl font-bold text-secondary mt-1">R$ 1.850</div>
+</div>
+</div>
+<!-- List items -->
+<div class="space-y-4 px-2">
+<div class="flex justify-between items-center py-2">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">shopping_bag</span>
+</div>
+<div>
+<div class="text-sm font-bold">Supermercado</div>
+<div class="text-xs text-on-surface-variant">Hoje, 14:30</div>
+</div>
+</div>
+<div class="text-sm font-bold text-error">- R$ 342,00</div>
+</div>
+<div class="flex justify-between items-center py-2">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">restaurant</span>
+</div>
+<div>
+<div class="text-sm font-bold">Restaurante</div>
+<div class="text-xs text-on-surface-variant">Ontem, 20:15</div>
+</div>
+</div>
+<div class="text-sm font-bold text-error">- R$ 120,50</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative accents -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl z-0"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl z-0"></div>
+</div>
+</div>
+</section>
+<!-- Benefits Section - Bento Grid -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl lg:text-5xl font-extrabold text-primary mb-6">Por que escolher o EasyFinance?</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto">Tecnologia de ponta para quem busca liberdade financeira com praticidade e segurança.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto lg:h-[600px]">
+<!-- Benefit 1 -->
+<div class="md:col-span-8 bg-white p-10 rounded-xl flex flex-col justify-between group hover:shadow-xl transition-all duration-500 overflow-hidden relative">
+<div>
+<div class="w-14 h-14 bg-primary rounded-2xl flex items-center justify-center text-on-primary mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">account_balance_wallet</span>
+</div>
+<h3 class="text-3xl font-bold text-primary mb-4">Controle total das suas finanças</h3>
+<p class="text-on-surface-variant text-lg max-w-md">Visualize todo o seu ecossistema financeiro em uma única tela, de forma intuitiva e sem complicações.</p>
+</div>
+<div class="mt-8 flex justify-end">
+<img class="w-64 h-40 object-cover rounded-lg rotate-3 group-hover:rotate-0 transition-transform duration-500" data-alt="Data visualization charts abstract" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnO4cZaYANqzRwMv-CDKmeGeFLDQH4VlWvV0kNmGb3QP5NuctS-rkci9XkoI6r6Mo2-HrgQU1GHPDcq6c66ruYLLzxvcCC57V21s7y8zK-eKUP3OiREmFcqQPTuseZ2lFMULy12qZucaE3s79Vu-NogeSfBzF8bqVYHsCIy6te37WiKh57KjRBW0Br8ulBYASBlFzn1MOj5tD-IKSIowZuOgZFoO5f4SCP_KMsuXbtKonPqfyknf8HMC4WmOBi8x7AbPiQNz_8WGE"/>
+</div>
+</div>
+<!-- Benefit 2 -->
+<div class="md:col-span-4 bg-secondary-container p-10 rounded-xl flex flex-col justify-between group hover:shadow-xl transition-all duration-500 text-on-secondary-container">
+<div>
+<div class="w-14 h-14 bg-white/30 backdrop-blur-md rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-3xl">trending_down</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 leading-tight">Evite gastar mais do que ganha</h3>
+<p class="opacity-80 font-medium">Alertas inteligentes que avisam quando você está chegando no limite do seu orçamento mensal.</p>
+</div>
+<div class="mt-12 text-6xl font-black opacity-10">0% DÉBITO</div>
+</div>
+<!-- Benefit 3 -->
+<div class="md:col-span-4 bg-primary p-10 rounded-xl flex flex-col justify-between group hover:shadow-xl transition-all duration-500 text-on-primary">
+<div>
+<div class="w-14 h-14 bg-secondary-container rounded-2xl flex items-center justify-center text-on-secondary-container mb-8">
+<span class="material-symbols-outlined text-3xl">savings</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 leading-tight">Saiba quanto ainda pode gastar no mês</h3>
+<p class="opacity-80 font-medium">Cálculos automáticos em tempo real que consideram seus gastos fixos e variáveis.</p>
+</div>
+<div class="mt-8">
+<div class="w-full bg-white/10 h-2 rounded-full overflow-hidden">
+<div class="bg-secondary-container h-full w-2/3"></div>
+</div>
+<div class="flex justify-between mt-2 text-[10px] font-bold tracking-widest uppercase opacity-60">
+<span>Gasto</span>
+<span>Disponível</span>
+</div>
+</div>
+</div>
+<!-- Benefit 4 -->
+<div class="md:col-span-8 bg-white p-10 rounded-xl flex items-center gap-10 group hover:shadow-xl transition-all duration-500 overflow-hidden">
+<div class="flex-1">
+<div class="w-14 h-14 bg-surface-container rounded-2xl flex items-center justify-center text-primary mb-8">
+<span class="material-symbols-outlined text-3xl">notifications_active</span>
+</div>
+<h3 class="text-3xl font-bold text-primary mb-4">Nunca mais esqueça contas para pagar</h3>
+<p class="text-on-surface-variant text-lg">Lembretes personalizados e automação que garantem que nenhuma fatura passe despercebida.</p>
+</div>
+<div class="hidden lg:block w-1/3">
+<div class="space-y-4">
+<div class="bg-surface-container-low p-4 rounded-lg flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-error"></div>
+<span class="text-sm font-bold">Vence hoje: Aluguel</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg flex items-center gap-3 opacity-50">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-sm font-bold">Pago: Internet Fiber</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 overflow-hidden bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-primary rounded-xl p-12 lg:p-24 relative overflow-hidden flex flex-col items-center text-center">
+<!-- Decor -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-secondary-container/10 rounded-full -mr-48 -mt-48 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-container/10 rounded-full -ml-48 -mb-48 blur-3xl"></div>
+<h2 class="text-4xl lg:text-6xl font-black text-on-primary mb-8 max-w-3xl z-10 leading-tight">
+                        Pronto para transformar sua vida financeira?
+                    </h2>
+<p class="text-primary-fixed/70 text-xl mb-12 max-w-xl z-10 font-medium">
+                        Junte-se a milhares de brasileiros que já recuperaram o fôlego financeiro com o EasyFinance.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 z-10">
+<button class="px-12 py-6 bg-secondary-container text-on-secondary-container font-black rounded-full hover:scale-105 transition-all text-lg shadow-lg">
+                            Criar minha conta agora
+                        </button>
+<button class="px-12 py-6 bg-primary-container text-on-primary font-bold rounded-full hover:bg-primary-container/80 transition-all text-lg border border-white/10">
+                            Falar com suporte
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface py-20 border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="text-2xl font-black tracking-tight text-primary mb-6">
+                    EasyFinance
+                </div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                    A plataforma inteligente que humaniza suas finanças e potencializa seus sonhos através do controle e organização.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">language</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">mail</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-6">Produto</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Funcionalidades</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Planos e Preços</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Segurança</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Dashboard</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-6">Suporte</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Central de Ajuda</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Comunidade</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contato</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-6">Legal</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Privacidade</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Termos de Uso</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-on-surface-variant opacity-60">© 2024 EasyFinance Premium Ledger. Todos os direitos reservados.</p>
+<div class="flex gap-6">
+<span class="text-xs text-on-surface-variant font-bold">Feito com foco em crescimento</span>
+</div>
+</div>
+</footer>
+<!-- Mobile Bottom Nav -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-8 md:hidden bg-white/80 dark:bg-slate-900/80 backdrop-blur-2xl shadow-[0_-10px_40px_rgba(6,20,73,0.06)] border-t border-white/10">
+<div class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/40 text-indigo-900 dark:text-indigo-200 rounded-[2rem] px-6 py-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-600 transition-transform active:scale-90">
+<span class="material-symbols-outlined">query_stats</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Reports</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-600 transition-transform active:scale-90">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Bills</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-600 transition-transform active:scale-90">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Profile</span>
+</div>
+</nav>
+</body></html>
